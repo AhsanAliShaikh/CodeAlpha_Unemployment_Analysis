@@ -1,0 +1,26 @@
+TASK 2: UNEMPLOYMENT ANALYSIS
+-----------------------------
+Dataset shape after cleaning: (740, 7)
+Date range: 2019-05-31 to 2020-06-30
+
+Average unemployment before March 2020: 9.51%
+Average unemployment from March 2020 onward: 17.77%
+Change: 8.26 percentage points
+
+Average unemployment by Area:
+Area
+Rural    10.32
+Urban    13.17
+
+Top 10 regions by average unemployment:
+Region
+Tripura             28.35
+Haryana             26.28
+Jharkhand           20.58
+Bihar               18.92
+Himachal Pradesh    18.54
+Delhi               16.50
+Jammu & Kashmir     16.19
+Chandigarh          15.99
+Rajasthan           14.06
+Uttar Pradesh       12.55
